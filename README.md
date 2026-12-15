@@ -72,4 +72,4 @@ vagrant halt
 ## Author
 **Tayobillz**
 
-DevOps and Infrastructure Learning Project.
+DevOps and Infrastructure Learning.
